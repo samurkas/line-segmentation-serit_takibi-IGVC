@@ -1,0 +1,33 @@
+# Model files
+*.pt
+*.onnx
+*.engine
+*.trt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Ultralytics cache
+.ultralytics/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
