@@ -1,7 +1,7 @@
-# Model files
-*.pt
-*.onnx
-*.engine
+# Model files (large, excluded)
+# *.pt
+# *.onnx
+# *.engine
 *.trt
 *.pth
 
